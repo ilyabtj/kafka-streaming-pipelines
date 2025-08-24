@@ -16,3 +16,6 @@ Producer ➝ raw-messages (3 partitions) ➝ Transformer ➝ transformed-message
 ```bash
 docker compose up -d
 
+### 3. Install Dependencies
+```bash
+py -m pip install -r requirements.txt
