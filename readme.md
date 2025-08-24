@@ -31,7 +31,7 @@ TOPIC=raw-messages
 TRANSFORMED_TOPIC=transformed-messages
 ```
 
-### 5. Jalankan Pipeline
+### 5. Jalankan Pipelinesssss
 ```bash
 py app/producer.py
 py app/transformer.py
