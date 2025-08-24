@@ -11,7 +11,7 @@ Pipeline:
 
 ## 🚀 Cara Jalanin
 
-### 0. Clone repo
+### 1. Clone repo
 ```bash
 git clone https://github.com/ilyabtj/kafka-streaming-pipelines.git
 cd kafka-streaming-pipelines
