@@ -24,6 +24,8 @@ cd kafka-streaming-pipelines
 docker compose up -d
 ```
 
+UI: http://localhost:8080
+
 ### 2b. Buat topic dengan 3 partitions (wajib)
 ```bash
 docker exec -it kafka kafka-topics.sh --create --topic raw-messages --partitions 3 --replication-factor 1 --bootstrap-server kafka:19092
